@@ -206,6 +206,150 @@ export const BUILT_BY_VETS_APPS: BuiltByVetsApp[] = [
     ],
   },
   {
+    slug: 'pocketcloud',
+    name: 'PocketCloud',
+    tagline:
+      'Cloud inventory, live retail cost modeling, and client-ready reporting.',
+    category: 'Cloud FinOps & Inventory',
+    status: 'live',
+    statusLabel: 'Live',
+    appUrl: 'https://pocketcloud.builtbyvets.app',
+    subdomain: 'pocketcloud.builtbyvets.app',
+    repoUrl: 'https://github.com/bangsmackpow/azure_resource_usage',
+    deployToCloudflareUrl:
+      'https://deploy.workers.cloudflare.com/?url=https://github.com/bangsmackpow/azure_resource_usage',
+    summary:
+      'Capture Azure estates via live Service Principal sync or offline JSON/CSV upload, price against live public retail rates with 1-yr/3-yr RI & Savings Plan comparisons, collaborate with Teams, and export brandable PDF & Excel reports.',
+    heroDescription:
+      'Built for cloud architects, MSPs, and technology professionals who need fast, auditable infrastructure cost baselines without spreadsheet gymnastics. Keep Azure credentials strictly private to your account while selectively sharing snapshots with your team — with AWS inventory support on the roadmap.',
+    metrics: [
+      { label: 'Retail Pricing', value: 'Live PAYG + RI/SP' },
+      { label: 'Ingestion Modes', value: 'Live / JSON / CSV' },
+      { label: 'Deliverables', value: 'PDF / Excel / CSV' },
+      { label: 'Cloud Access', value: 'Free Forever' },
+    ],
+    features: [
+      {
+        title: 'Live Sync, Offline Upload & Sample Estate',
+        description:
+          'Query Azure Resource Graph and Azure Monitor metrics directly, import az graph / az resource list JSON or CSV exports, or test immediately with a 31-resource enterprise sample estate.',
+      },
+      {
+        title: 'Live Retail & Commitment Comparisons',
+        description:
+          'Automatically matches resources against official Azure Public Retail Prices with D1 caching and compares Pay-As-You-Go against 1-Year and 3-Year Reservations and Savings Plans.',
+      },
+      {
+        title: 'Strictly Private Service Principal Vault',
+        description:
+          'Sign in with Email, Google, or Microsoft OAuth. Your Azure Service Principal secrets are encrypted at rest with AES-256-GCM and never shared with any team or teammate.',
+      },
+      {
+        title: 'Teams & Per-Snapshot Sharing',
+        description:
+          'Create teams, invite colleagues via email, and choose per snapshot whether it stays private or is shared with a team for collaborative overrides and exports.',
+      },
+      {
+        title: 'Generic or Brandable Executive Reports',
+        description:
+          'Export executive PDFs with vector spend charts, 5-sheet Excel workbooks with live SUM/SUMIF/COUNTIF formulas, and CSVs — defaulting to generic PocketCloud or switching to Personal or Team branding.',
+      },
+      {
+        title: 'Multi-Cloud Roadmap (AWS Coming)',
+        description:
+          'Structured from day one around provider-agnostic snapshots and generic cost reporting so AWS and multi-cloud inventories slot in cleanly alongside Azure.',
+      },
+    ],
+    deploymentOptions: [
+      {
+        kind: 'managed_cloud',
+        title: 'PocketCloud Managed SaaS',
+        subtitle: 'Free for Technology Professionals',
+        description:
+          'Sign up free with Email, Google, or Microsoft OAuth on Cloudflare Workers and D1. Start in your own private workspace and create teams whenever you want to share reports.',
+        bullets: [
+          'Free accounts with no feature paywalls',
+          'Encrypted private Azure credentials per user',
+          'Email team invitations & selective report sharing',
+        ],
+      },
+      {
+        kind: 'self_hosted_cloudflare',
+        title: 'Self-Hosted on Your Cloudflare Account',
+        subtitle: 'Full Data & Key Ownership',
+        description:
+          'Deploy the open-source TanStack Start + Better Auth + Drizzle D1 stack directly to your own Cloudflare Workers account.',
+        bullets: [
+          'Runs on Cloudflare Workers Free & Paid plans',
+          'Bring your own OAuth apps and encryption keys',
+          'Zero third-party telemetry or data egress',
+        ],
+      },
+    ],
+    pricingTiers: [
+      {
+        id: 'free',
+        name: 'PocketCloud Cloud',
+        badge: 'Free',
+        priceLabel: '$0',
+        periodLabel: 'free to use',
+        description:
+          'Full access to live Azure sync, JSON/CSV imports, retail + RI/SP pricing, teams, and brandable PDF/Excel/CSV exports.',
+        deploymentModel: 'managed_cloud',
+        deploymentLabel: 'Managed Cloud',
+        billingMode: 'free',
+        ctaLabel: 'Launch PocketCloud Free',
+        actionUrl: 'https://pocketcloud.builtbyvets.app',
+        featured: true,
+        highlights: [
+          'Email, Google & Microsoft OAuth sign-in',
+          'Private AES-256-GCM Azure SPN credentials',
+          'Teams, email invites & per-report sharing',
+          'Executive PDF, Excel (.xlsx) & CSV exports',
+        ],
+      },
+      {
+        id: 'self-hosted',
+        name: 'Self-Hosted Cloudflare',
+        badge: 'Open Source',
+        priceLabel: '$0',
+        periodLabel: 'your CF account',
+        description:
+          'Run PocketCloud inside your own Cloudflare Workers and D1 database with full control over secrets, OAuth, and email sending.',
+        deploymentModel: 'self_hosted_cloudflare',
+        deploymentLabel: 'Self-Hosted on Cloudflare',
+        billingMode: 'free',
+        ctaLabel: 'View on GitHub',
+        actionUrl: 'https://github.com/bangsmackpow/azure_resource_usage',
+        highlights: [
+          'TanStack Start + Better Auth + Drizzle ORM',
+          'Deploy with Wrangler & D1 migrations',
+          'Full data residency in your account',
+        ],
+      },
+      {
+        id: 'dedicated',
+        name: 'Dedicated Enterprise',
+        badge: 'Custom',
+        priceLabel: 'Custom',
+        periodLabel: 'contact us',
+        description:
+          'Need a dedicated isolated deployment, custom cloud provider connectors, or white-label advisory workflows? Reach out to our team.',
+        deploymentModel: 'dedicated_enterprise',
+        deploymentLabel: 'Dedicated Cloudflare / Custom',
+        billingMode: 'contact',
+        ctaLabel: 'Contact Built by Vets',
+        actionUrl:
+          'mailto:hello@builtbyvets.app?subject=PocketCloud%20Dedicated%20Inquiry',
+        highlights: [
+          'Isolated Workers & D1 instance',
+          'Custom branding & provider integrations',
+          'Direct engineering support',
+        ],
+      },
+    ],
+  },
+  {
     slug: 'titleforge',
     name: 'Title Forge',
     tagline: 'Modern real estate title abstracting and chain-of-title workflow platform.',

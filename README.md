@@ -13,6 +13,7 @@ Each application is licensed independently (Free, Subscription, One-Time Self-Ho
 | App | Live Subdomain | Landing Page Route | Status |
 |---|---|---|---|
 | **Pocket365** | `pocket365.builtbyvets.app` | `/apps/pocket365` | Live |
+| **PocketCloud** | `pocketcloud.builtbyvets.app` | `/apps/pocketcloud` | Live |
 | **Title Forge** *(migrating from `abstract.builtnetworks.com`)* | `titleforge.builtbyvets.app` | `/apps/titleforge` | Live |
 | **PocketCRM** | `pocketcrm.builtbyvets.app` | `/apps/pocketcrm` | Early Access |
 | **SiteDig** | `sitedig.builtbyvets.app` | `/apps/sitedig` | Early Access |
